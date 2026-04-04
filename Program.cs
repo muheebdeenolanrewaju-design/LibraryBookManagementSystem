@@ -7,10 +7,7 @@ class Program
     {
         while (true)
         {
-            Console.WriteLine("\nSelect Role:");
-            Console.WriteLine("1. Admin");
-            Console.WriteLine("2. User");
-            Console.WriteLine("3. Exit");
+            Console.WriteLine("<---------->\nSelect Role:\n1. Admin\n2. User\n3. Exit");
 
             string choice = Console.ReadLine();
 
@@ -27,13 +24,7 @@ class Program
     {
         while (true)
         {
-            Console.WriteLine("\nAdmin Menu:");
-            Console.WriteLine("1. Add Book");
-            Console.WriteLine("2. View All Books");
-            Console.WriteLine("3. Find Book");
-            Console.WriteLine("4. Delete Book");
-            Console.WriteLine("5. Count Available");
-            Console.WriteLine("6. Back");
+            Console.WriteLine("<---------->\nAdmin Menu:\n1. Add Book\n2. View All Books\n3. Find Book\n4. Delete Book\n5. Count Available\n6. Back");
 
             string choice = Console.ReadLine();
 
@@ -76,12 +67,7 @@ class Program
     {
         while (true)
         {
-            Console.WriteLine("\nUser Menu:");
-            Console.WriteLine("1. View Available");
-            Console.WriteLine("2. Borrow Book");
-            Console.WriteLine("3. Return Book");
-            Console.WriteLine("4. Find Book");
-            Console.WriteLine("5. Back");
+            Console.WriteLine("<---------->\nUser Menu:\n1. View Available\n2. Borrow Book\n3. Return Book\n4. Find Book\n5. Back");
 
             string choice = Console.ReadLine();
 

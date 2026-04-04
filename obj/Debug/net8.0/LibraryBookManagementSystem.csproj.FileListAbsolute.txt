@@ -1,0 +1,15 @@
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\bin\Debug\net8.0\LibraryBookManagementSystem.exe
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\bin\Debug\net8.0\LibraryBookManagementSystem.deps.json
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\bin\Debug\net8.0\LibraryBookManagementSystem.runtimeconfig.json
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\bin\Debug\net8.0\LibraryBookManagementSystem.dll
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\bin\Debug\net8.0\LibraryBookManagementSystem.pdb
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\LibraryBookManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\LibraryBookManagementSystem.AssemblyInfoInputs.cache
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\LibraryBookManagementSystem.AssemblyInfo.cs
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\LibraryBookManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\LibraryBookManagementSystem.sourcelink.json
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\LibraryBookManagementSystem.dll
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\refint\LibraryBookManagementSystem.dll
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\LibraryBookManagementSystem.pdb
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\LibraryBookManagementSystem.genruntimeconfig.cache
+C:\Users\HP\RiderProjects\LibraryBookManagementSystem\obj\Debug\net8.0\ref\LibraryBookManagementSystem.dll

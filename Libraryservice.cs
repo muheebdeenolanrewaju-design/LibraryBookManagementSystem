@@ -18,7 +18,7 @@ public static class LibraryService
     {
         foreach (var book in books)
         {
-            Console.WriteLine($"{book.Title} - {book.ISBN} - Available: {book.IsAvailable}");
+            Console.WriteLine($"<------------->\n{book.Title} - {book.ISBN} - Available: {book.IsAvailable}");
         }
     }
 
@@ -35,19 +35,19 @@ public static class LibraryService
 
         if (book == null)
         {
-            Console.WriteLine("Book not found!");
+            Console.WriteLine("<---------->\nBook not found!");
             return;
         }
 
         books.Remove(book);
-        Console.WriteLine("Book deleted!");
+        Console.WriteLine("<---------->\nBook deleted!");
     }
 
     // COUNT AVAILABLE
     public static void CountAvailable()
     {
         int count = books.FindAll(b => b.IsAvailable).Count;
-        Console.WriteLine($"Available Books: {count}");
+        Console.WriteLine($"<---------->\nAvailable Books: {count}");
     }
 
     // BORROW BOOK
@@ -57,18 +57,18 @@ public static class LibraryService
 
         if (book == null)
         {
-            Console.WriteLine("Book not found!");
+            Console.WriteLine("<---------->\nBook not found!");
             return;
         }
 
         if (!book.IsAvailable)
         {
-            Console.WriteLine("Book already borrowed!");
+            Console.WriteLine("<---------->\nBook already borrowed!");
             return;
         }
 
         book.IsAvailable = false;
-        Console.WriteLine("Book borrowed successfully!");
+        Console.WriteLine("<---------->\nBook borrowed successfully!");
     }
 
     // RETURN BOOK
@@ -78,12 +78,12 @@ public static class LibraryService
 
         if (book == null)
         {
-            Console.WriteLine("Book not found!");
+            Console.WriteLine("<---------->\nBook not found!");
             return;
         }
 
         book.IsAvailable = true;
-        Console.WriteLine("Book returned!");
+        Console.WriteLine("<---------->\nBook returned!");
     }
 
     // VIEW AVAILABLE
@@ -93,7 +93,7 @@ public static class LibraryService
         {
             if (book.IsAvailable)
             {
-                Console.WriteLine($"{book.Title} - {book.ISBN}");
+                Console.WriteLine($"<---------->\n{book.Title} - {book.ISBN}");
             }
         }
     }
